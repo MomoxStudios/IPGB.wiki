@@ -9,6 +9,7 @@
 | ipgb\db | sv_cdb.lua, sv_mysql.lua, sv_sqlite.lua | SQL Modules |
 
 >Files (seen from [IPGB-folder]/lua)
+
 | File | Path | Function|
 | :-------------: |:-------------:|:-----:|
 | sv_ipgb_init.lua | autorun/server | IPGB-Core |
