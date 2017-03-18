@@ -20,7 +20,8 @@ Here's an example from **[freegeoip.net](http://freegeoip.net)**
 
 ![Image](https://momoxstudios.net/wp-content/uploads/2017/03/7200e08b8c1.png)
 
-Have a look at line 6 ( "country_code": "US",). freegeoip.net uses "country_code", whereas others use "countryCode" or "CC". Note: **This is case-sensitive ** .
+Have a look at line 6 ( "country_code": "US",). freegeoip.net uses "country_code", whereas others use "countryCode" or "CC". 
+Note: **This is case-sensitive**
 
 So just enter whatever returns the two-digit Country code in the "CC key" field.
 
