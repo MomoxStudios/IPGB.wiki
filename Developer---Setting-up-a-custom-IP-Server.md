@@ -4,11 +4,14 @@
 
 The Custom URL must be the URL to your API. The format **MUST be** **JSON**. IPGB automatically adds the clientIP add the end, so **don't forget to add "/" at the end of your URL**.
 
+Here's an example from **[freegeoip.net](http://freegeoip.net)** 
+"http://freegeoip.net/json/" would be the valid config entry
+
 `CC key`
 
 (Had no better name for it). Your API returns a JSON table and as you might know, one part of this table is the countryCode, but because there is no global default name for this, you might have to enter the name of the value.
 
-Here's an example from **freegeoip.net** 
+Here's an example from **[freegeoip.net](http://freegeoip.net)** 
 
 ![Image](https://momoxstudios.net/wp-content/uploads/2017/03/7200e08b8c1.png)
 
