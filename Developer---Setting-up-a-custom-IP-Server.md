@@ -1,5 +1,7 @@
 > Note: There's no real reason to do this, IPGB comes with 2 reliable, free and unlimited IP-Servers. Only do this if you want to extend the script and if you know what you do!
 
+***
+
 `Custom URL`
 
 The Custom URL must be the URL to your API. The format **MUST be** **JSON**. IPGB automatically adds the clientIP add the end, so **don't forget to add "/" at the end of your URL**.
@@ -7,6 +9,8 @@ The Custom URL must be the URL to your API. The format **MUST be** **JSON**. IPG
 Here's an example from **[freegeoip.net](http://freegeoip.net)** 
 
 `http://freegeoip.net/json/` would be the valid config entry
+
+***
 
 `CC key`
 
