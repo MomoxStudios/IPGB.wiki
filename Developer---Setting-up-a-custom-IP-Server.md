@@ -6,7 +6,7 @@ The Custom URL must be the URL to your API. The format **MUST be** **JSON**. IPG
 
 Here's an example from **[freegeoip.net](http://freegeoip.net)** 
 
-"http://freegeoip.net/json/" would be the valid config entry
+`"http://freegeoip.net/json/"` would be the valid config entry
 
 `CC key`
 
