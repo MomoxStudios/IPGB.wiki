@@ -1,7 +1,7 @@
 > Got Problems installing the script? No worries, here I'll show you how to do this step!
 
 
-***
+*** Configuring 
 
 ## Installation
 
