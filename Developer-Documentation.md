@@ -1,6 +1,6 @@
 ## Files&Folders
 
-> Folders (seen from [IPGB-folder]/lua)
+> Folders (relative to [IPGB-folder]/lua)
 
 | Name      | Content | Extra |
 | :-------------: |:-------------:|:-----:|
@@ -8,7 +8,7 @@
 | ipgb | sv_config.lua, sv_datahandler, sv_logger.lua, sv_messagehandler.lua, sv_networking.lua, sv_updater.lua| Modules |
 | ipgb\db | sv_cdb.lua, sv_mysql.lua, sv_sqlite.lua | SQL Modules |
 
->Files (seen from [IPGB-folder]/lua)
+>Files (relative to [IPGB-folder]/lua)
 
 | File | Path | Function|
 | :-------------: |:-------------:|:-----:|
