@@ -10,7 +10,7 @@
 |   IPGB_resetConfig   |           ---           |     Resets the config to the default values     |
 |   IPGB_updateCheck   |           ---           |            Checks for Script updates            |
 | IPGB_InvertWhitelist |   `bool` (true/false)   |   Inverts the Whitelist (Whitelist->Blacklist)  |
-|    IPGB_KickBadIPs   |    `bool` (true/false   |             Kick "Bad" (Local) IPs?             |
+|    IPGB_KickBadIPs   |    `bool` (true/false)  |             Kick "Bad" (Local) IPs?             |
 |  IPGB_WhitelistAddCC | `cc` (Country Iso Code) |            Whitelists a Country Code            |
 | IPGB_WhitelistAddSID |    `sid` (SteamID32)    |              Whitelists a SteamID32             |
 |  IPGB_WhitelistRemCC |  `cc`(Country Iso Code) |    Removes a Country Code from the Whitelist    |
