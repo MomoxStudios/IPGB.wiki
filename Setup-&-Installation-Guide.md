@@ -1,0 +1,1 @@
+> This guide will take you (step-by-step) through the initial installation and configuration. This should take less then 5 minutes.
