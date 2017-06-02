@@ -5,8 +5,8 @@
 | Name      | Content | Extra |
 | :-------------: |:-------------:|:-----:|
 | autorun | Client: cl_ipgb_initlua Server: sv_ipgb_init.lua | Core Folders |
-| ipgb | sv_config.lua, sv_datahandler, sv_logger.lua, sv_messagehandler.lua, sv_networking.lua, sv_updater.lua| Modules |
-| ipgb\db | sv_cdb.lua, sv_mysql.lua, sv_sqlite.lua | SQL Modules |
+| ipgb | sv_datahandler, sv_logger.lua, sv_messagehandler.lua, sv_networking.lua, sv_updater.lua| Modules |
+| ipgb\db | sv_mysqloo.lua, sv_sqlite.lua | SQL Modules |
 
 >Files (relative to [IPGB-folder]/lua)
 
@@ -14,14 +14,12 @@
 | :-------------: |:-------------:|:-----:|
 | sv_ipgb_init.lua | autorun/server | IPGB-Core |
 | cl_ipgb_init.lua | autorun/client | IPGB-Cl-Core (VGUI) |
-| sv_config.lua | ipgb | Config |
 | sv_datahandler.lua | ipgb | Manages (Write/Read/Find) generated files (logs, etc.)  |
 | sv_logger.lua | ipgb | Mangages (Creates&Updates) Logs |
 | sv_messagehandler.lua | ipgb | Formats Messages for easier use |
 | sv_networking.lua | ipgb | Manages Networking (Send/Receive Informations) |
 | sv_updater.lua | ipgb | Checks for Script Updates |
-| sv_mysql.lua | ipgb\db | MySQL DB-Handler |
-| sv_cdb.lua | ipgb\db|  | CDB DB-Handler |
+| sv_mysqloo.lua | ipgb\db | MySQL DB-Handler |
 | sv_sqlite.lua | ipgb\db| SQLite DB-Handler |
 
 
@@ -47,7 +45,7 @@ _Example_: `IPGB.Util.updateCheck()`
 
 > [Function] Types
 
-Wont list up all the functions, sorry (Just too many)-
+Won't list up all the functions, sorry (Just too many)-
 
 ***
 
