@@ -15,7 +15,7 @@
 
 ## Configuration
 
-1. Install the addon, restart your server and join it. (You might need to whitelist your Country because it will be blocked by default. To do so: Enter "IPGB_WhiteListAddCC [You Country Code]" in the console. A list of all Country codes can be found [here](https://en.wikipedia.org/wiki/ISO_3166-1#Officially_assigned_code_elements))
+1. Install the addon, restart your server and join it. (You might need to whitelist your Country because it may be blocked by default. To do so: Enter "IPGB_WhiteListAddCC [You Country Code]" in the console. A list of all Country codes can be found [here](https://en.wikipedia.org/wiki/ISO_3166-1#Officially_assigned_code_elements))
 2. Open up the console (ingame) and enter `ipgb_adminmenu` in the console (**superadmin privileges required**) OR type in "!ipgb" in the chat.
 3. Configure the addon, every complicated part comes with a handy "Help"-Button
 4. Press "Save"
